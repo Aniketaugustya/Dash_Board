@@ -1,0 +1,101 @@
+{
+  "soil_features": [
+    "Soil_Moisture",
+    "Ambient_Temperature",
+    "Soil_Temperature",
+    "Humidity",
+    "Light_Intensity",
+    "Soil_pH",
+    "Nitrogen_Level",
+    "Phosphorus_Level",
+    "Potassium_Level",
+    "Chlorophyll_Content",
+    "Electrochemical_Signal"
+  ],
+  "weather_features": [
+    "Weather_Temperature",
+    "Weather_Humidity",
+    "Rainfall_24h",
+    "Wind_Speed",
+    "Pressure",
+    "UV_Index",
+    "Growing_Degree_Days"
+  ],
+  "model_version": "2.0_enhanced",
+  "trained_at": "2025-10-05T15:41:13.722240",
+  "accuracy": 0.705,
+  "feature_importance": [
+    {
+      "feature": "Growing_Degree_Days",
+      "importance": 0.11373853286284227
+    },
+    {
+      "feature": "Ambient_Temperature",
+      "importance": 0.10489534747486547
+    },
+    {
+      "feature": "Weather_Temperature",
+      "importance": 0.10317557225578992
+    },
+    {
+      "feature": "Nitrogen_Level",
+      "importance": 0.10186692941959319
+    },
+    {
+      "feature": "Soil_pH",
+      "importance": 0.0658687934381672
+    },
+    {
+      "feature": "Rainfall_24h",
+      "importance": 0.06519455559816402
+    },
+    {
+      "feature": "Soil_Moisture",
+      "importance": 0.060435211920283366
+    },
+    {
+      "feature": "Pressure",
+      "importance": 0.04409470786184455
+    },
+    {
+      "feature": "UV_Index",
+      "importance": 0.04370989594247152
+    },
+    {
+      "feature": "Phosphorus_Level",
+      "importance": 0.038922565562063256
+    },
+    {
+      "feature": "Humidity",
+      "importance": 0.037668043392549914
+    },
+    {
+      "feature": "Wind_Speed",
+      "importance": 0.03550592210857286
+    },
+    {
+      "feature": "Electrochemical_Signal",
+      "importance": 0.03397762091890004
+    },
+    {
+      "feature": "Potassium_Level",
+      "importance": 0.03231693238309074
+    },
+    {
+      "feature": "Light_Intensity",
+      "importance": 0.030985679236609345
+    },
+    {
+      "feature": "Soil_Temperature",
+      "importance": 0.030590784949752453
+    },
+    {
+      "feature": "Weather_Humidity",
+      "importance": 0.02968830402479139
+    },
+    {
+      "feature": "Chlorophyll_Content",
+      "importance": 0.027364600649648477
+    }
+  ]
+}
